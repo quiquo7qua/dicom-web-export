@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Assistenza — DICOM Web Export</title>
+<link rel="icon" href="icon128.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <img src="icon128.png" alt="">
+  <a class="brand" href="./">DICOM Web Export</a>
+  <nav><a href="./">Home</a><a href="support.html" aria-current="page">Assistenza</a><a href="privacy.html">Privacy</a></nav>
+</header>
+<main>
+  <h1>Assistenza</h1>
+  <p class="lead">Per domande, problemi o segnalazioni scrivi a <a href="mailto:a.campisi404@gmail.com">a.campisi404@gmail.com</a>. Indica il browser, il viewer che usi e cosa compare nel pannello.</p>
+
+  <h2>Installazione su Safari (Mac)</h2>
+  <ol>
+    <li>Scarica <a href="https://github.com/quiquo7qua/dicom-web-export/releases/latest/download/DICOM-Web-Export-Safari.zip">DICOM-Web-Export-Safari.zip</a> e aprilo.</li>
+    <li>Sposta <strong>DICOM Web Export</strong> nella cartella Applicazioni e aprila una volta.</li>
+    <li>In Safari apri Impostazioni &gt; Estensioni e attiva <strong>DICOM Web Export</strong>.</li>
+  </ol>
+
+  <h2>Primo utilizzo</h2>
+  <ol>
+    <li>Apri il sito del tuo viewer DICOM e accedi come al solito.</li>
+    <li>Clicca l'icona dell'estensione nella barra del browser e scegli <strong>Attiva su questo sito</strong>; accetta la richiesta di permesso. La pagina si ricarica.</li>
+    <li>Apri uno studio e clicca il pulsante <strong>DICOM</strong> in basso a destra.</li>
+    <li>Scegli le serie e le opzioni, poi clicca <strong>Esporta</strong>. Lo zip viene salvato tra i download.</li>
+  </ol>
+  <p class="small">Per provarla senza un viewer ospedaliero puoi usare il <a href="https://orthanc.uclouvain.be/demo/ohif/viewer?StudyInstanceUIDs=1.2.840.113619.2.176.2025.1499492.7391.1171285944.390">viewer dimostrativo pubblico di Orthanc</a>, che contiene solo studi anonimi.</p>
+
+  <h2>Problemi frequenti</h2>
+  <h3>Il pannello dice "Nessuno studio riconosciuto"</h3>
+  <p>Apri uno studio nel viewer e riapri il pannello. Se il messaggio resta, il viewer probabilmente invia al browser solo immagini già renderizzate oppure usa un token di autenticazione: in quei casi l'estensione non può scaricare i file originali.</p>
+  <h3>Mancano alcune serie</h3>
+  <p>Clicca <strong>Ricarica</strong> nel pannello. Se il problema resta, scrivimi indicando il viewer e la versione dell'estensione (la trovi in fondo al popup).</p>
+  <h3>Alcuni file risultano esclusi</h3>
+  <p>Con l'anonimizzazione attiva vengono esclusi gli oggetti che spesso contengono dati identificativi nell'immagine o nel testo (secondary capture, ecografie, report strutturati, immagini con scritte impresse). L'elenco è nel file <code>export_log.txt</code> dentro lo zip.</p>
+  <h3>Su Safari l'estensione non compare</h3>
+  <p>Verifica che l'app sia nella cartella Applicazioni e di averla aperta almeno una volta, poi riapri Safari e controlla in Impostazioni &gt; Estensioni.</p>
+
+  <hr>
+  <section id="english">
+  <p class="lang">English</p>
+  <h2>Support</h2>
+  <p>For questions or problems, write to <a href="mailto:a.campisi404@gmail.com">a.campisi404@gmail.com</a>, stating your browser, your viewer and what the panel shows.</p>
+  <h3>Install on Safari (Mac)</h3>
+  <ol>
+    <li>Download <a href="https://github.com/quiquo7qua/dicom-web-export/releases/latest/download/DICOM-Web-Export-Safari.zip">DICOM-Web-Export-Safari.zip</a> and open it.</li>
+    <li>Move <strong>DICOM Web Export</strong> to Applications and open it once.</li>
+    <li>In Safari, open Settings &gt; Extensions and turn on <strong>DICOM Web Export</strong>.</li>
+  </ol>
+  <h3>How to use it</h3>
+  <ol>
+    <li>Open your DICOM viewer site and log in as usual.</li>
+    <li>Click the extension icon and choose <strong>Attiva su questo sito</strong> (enable on this site); accept the permission prompt. The page reloads.</li>
+    <li>Open a study and click the <strong>DICOM</strong> button at the bottom right.</li>
+    <li>Tick the series, then click <strong>Esporta</strong> (export). The zip is saved to your downloads.</li>
+  </ol>
+  <p>To try it without a hospital viewer, use the <a href="https://orthanc.uclouvain.be/demo/ohif/viewer?StudyInstanceUIDs=1.2.840.113619.2.176.2025.1499492.7391.1171285944.390">public Orthanc demo viewer</a>, which holds anonymised studies only. The interface is currently in Italian.</p>
+  </section>
+</main>
+<footer>
+  DICOM Web Export è un progetto indipendente di Antonino Campisi, non affiliato né approvato da Agfa o da altri produttori di viewer. · <a href="privacy.html">Privacy</a>
+</footer>
+</body>
+</html>

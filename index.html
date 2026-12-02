@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DICOM Web Export</title>
+<meta name="description" content="Estensione per Chrome e Safari che esporta in zip i file DICOM originali dello studio aperto in un viewer web.">
+<link rel="icon" href="icon128.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <img src="icon128.png" alt="">
+  <a class="brand" href="./">DICOM Web Export</a>
+  <nav><a href="./" aria-current="page">Home</a><a href="support.html">Assistenza</a><a href="privacy.html">Privacy</a></nav>
+</header>
+<main>
+  <h1>Esporta i file DICOM originali dal viewer web</h1>
+  <p class="lead">Un'estensione per Chrome e Safari che scarica, in un unico zip, le serie che scegli dello studio aperto nel viewer DICOM web in cui sei già autenticato.</p>
+
+  <div class="downloads">
+    <div class="card">
+      <h3>Chrome</h3>
+      <p class="small">In arrivo sul Chrome Web Store.</p>
+      <a class="btn off" href="#">Chrome Web Store</a>
+    </div>
+    <div class="card">
+      <h3>Safari (Mac)</h3>
+      <p class="small">App firmata e notarizzata da Apple, macOS 12 o successivo. App Store in arrivo.</p>
+      <a class="btn" href="https://github.com/quiquo7qua/dicom-web-export/releases/latest/download/DICOM-Web-Export-Safari.zip">Scarica per Safari</a>
+    </div>
+  </div>
+
+  <h2>Cosa fa</h2>
+  <ul>
+    <li>Riconosce lo studio aperto nel viewer ed elenca le sue serie.</li>
+    <li>Scarica i file DICOM originali dal server del viewer, con la sessione già attiva nel browser.</li>
+    <li>Ti fa scegliere le serie e crea un file zip con una cartella per serie.</li>
+    <li>Anonimizzazione di base delle intestazioni (attiva per impostazione predefinita), compressione senza perdita facoltativa.</li>
+    <li>È spenta su tutti i siti finché non la attivi tu, sito per sito.</li>
+  </ul>
+
+  <h2>Viewer compatibili</h2>
+  <ul>
+    <li><strong>Agfa XERO</strong>: sviluppata e provata su un sistema reale.</li>
+    <li><strong>Viewer DICOMweb standard</strong> che usano la sessione del browser (ad esempio OHIF su Orthanc). Puoi provarla sul <a href="https://orthanc.uclouvain.be/demo/ohif/viewer?StudyInstanceUIDs=1.2.840.113619.2.176.2025.1499492.7391.1171285944.390">server dimostrativo pubblico di Orthanc</a>.</li>
+  </ul>
+  <p class="small">Non funziona con i viewer che inviano al browser solo immagini già renderizzate, né con quelli che autenticano le richieste con un token invece che con la sessione del browser.</p>
+
+  <h2>Privacy</h2>
+  <p>Tutto avviene nel tuo browser: nessun dato viene inviato allo sviluppatore o a terzi. I file vanno dal server del viewer direttamente al tuo computer. <a href="privacy.html">Leggi la privacy policy</a>.</p>
+
+  <h2>Responsabilità</h2>
+  <p>Ogni file esportato è un accesso registrato dal server del viewer a nome del tuo account. Usa l'estensione solo dove sei autorizzato a esportare quei dati e nel rispetto della normativa sulla protezione dei dati. L'anonimizzazione di base non è un'anonimizzazione certificata. L'estensione non è destinata alla diagnosi.</p>
+
+  <hr>
+  <p class="lang">English</p>
+  <h2>Export the original DICOM files from your web viewer</h2>
+  <p>A Chrome and Safari extension that downloads, as a single zip, the series you choose from the study open in the web DICOM viewer you are already logged into. It works with Agfa XERO and with standard DICOMweb viewers that use the browser session (for example OHIF on Orthanc). Everything happens in your browser; nothing is sent to the developer or to any third party. It is inactive on every site until you enable it. The interface is currently in Italian.</p>
+  <p><a href="https://github.com/quiquo7qua/dicom-web-export/releases/latest/download/DICOM-Web-Export-Safari.zip">Download for Safari (Mac)</a> · <a href="support.html#english">Support</a> · <a href="privacy.html#english">Privacy policy</a></p>
+</main>
+<footer>
+  DICOM Web Export è un progetto indipendente di Antonino Campisi, non affiliato né approvato da Agfa o da altri produttori di viewer. I nomi dei prodotti servono solo a indicare la compatibilità. · <a href="mailto:a.campisi404@gmail.com">a.campisi404@gmail.com</a>
+</footer>
+</body>
+</html>
